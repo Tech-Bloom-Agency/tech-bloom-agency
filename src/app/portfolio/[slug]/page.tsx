@@ -29,8 +29,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${project.title} — Portfolio Tech Bloom Agency`,
+    title: `${project.title} : ${project.category}`,
     description: project.shortDesc,
+    alternates: { canonical: `/portfolio/${project.slug}` },
     openGraph: {
       type: "article",
       locale: "fr_FR",

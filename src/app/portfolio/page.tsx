@@ -4,7 +4,7 @@ import PageHero from "@/components/ui/PageHero";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Portfolio — Projets & Réalisations | Tech Bloom Agency",
+  title: "Portfolio : projets et réalisations",
   description: "Découvrez nos réalisations : sites web, identité visuelle et stratégies marketing pour entrepreneurs et PME malgaches et internationaux.",
   keywords: [
     "réalisations agence digitale Madagascar",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    title: "Portfolio — Tech Bloom Agency",
+    title: "Portfolio : Tech Bloom Agency",
     description: "Sites web, branding et marketing digital pour PME et entrepreneurs.",
     url: "/portfolio",
     siteName: "Tech Bloom Agency",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Portfolio — Tech Bloom Agency",
+    title: "Portfolio : Tech Bloom Agency",
     description: "Réalisations web, branding et marketing digital.",
     images: ["/og/og-portfolio.jpg"],
   },

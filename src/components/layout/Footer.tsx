@@ -15,7 +15,7 @@ export default function Footer() {
                     <div className="flex flex-col md:flex-row md:items-end justify-between gap-12">
                         <div className="space-y-8 max-w-2xl">
                             <span className="text-xs font-bold tracking-[0.3em] uppercase text-brand-red-rose">
-                                Prêt à écolre ?
+                                Prêt à éclore ?
                             </span>
                             <h2 className="text-5xl lg:text-7xl font-serif font-bold text-white leading-[0.95] tracking-tight">
                                 Débutons votre <br />
@@ -41,7 +41,7 @@ export default function Footer() {
                              <Link
                                 href="/"
                                 className="flex items-center"
-                                aria-label={`${SITE_CONFIG.name} — retour à l'accueil`}
+                                aria-label={`${SITE_CONFIG.name}, retour à l'accueil`}
                             >
                                 {/* Logo officiel TBA — version horizontale marine sur fond clair */}
                                 <Logo variant="horizontal" width={160} className="h-9 w-auto" />

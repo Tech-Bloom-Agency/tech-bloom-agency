@@ -9,7 +9,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 import { FORMULES, SECTEURS, DELAI_LIVRAISON } from "@/data/secteurs";
 
 export const metadata: Metadata = {
-  title: "Site web pour restaurants et hôtels à Antananarivo — Tarifs | Tech Bloom Agency",
+  title: "Sites web pour restaurants et hôtels",
   description:
     "Sites web pour restaurants et hôtels à Madagascar : bouton WhatsApp, visibilité Google locale et réservation en ligne sans commission. Trois formules, tarifs indicatifs à partir de 1 750 000 Ar, livrées en 14 jours ouvrés.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    title: "Sites web pour restaurants et hôtels — Tech Bloom Agency",
+    title: "Sites web pour restaurants et hôtels : Tech Bloom Agency",
     description:
       "Trois formules claires, tarifs indicatifs en ariary, livraison en 14 jours ouvrés. WhatsApp, visibilité Google et réservation directe.",
     url: "/restaurants-hotels",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sites web pour restaurants et hôtels — Tech Bloom Agency",
+    title: "Sites web pour restaurants et hôtels : Tech Bloom Agency",
     description:
       "Trois formules, tarifs indicatifs, livraison en 14 jours ouvrés à Antananarivo.",
     images: ["/og/default.jpg"],

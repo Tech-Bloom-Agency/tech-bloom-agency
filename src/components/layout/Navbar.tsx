@@ -33,7 +33,7 @@ export default function Navbar({ scrolled }: NavbarProps) {
         <Link
           href="/"
           className="flex items-center"
-          aria-label={`${SITE_CONFIG.name} — retour à l'accueil`}
+          aria-label={`${SITE_CONFIG.name}, retour à l'accueil`}
         >
           <Logo
             variant={onDarkHero ? "horizontal-blanc" : "horizontal"}
@@ -96,7 +96,7 @@ export default function Navbar({ scrolled }: NavbarProps) {
               href="/"
               onClick={() => setIsOpen(false)}
               className="absolute top-6 left-8 flex items-center"
-              aria-label={`${SITE_CONFIG.name} — retour à l'accueil`}
+              aria-label={`${SITE_CONFIG.name}, retour à l'accueil`}
             >
               <Logo variant="horizontal" width={140} className="h-8 w-auto" />
             </Link>

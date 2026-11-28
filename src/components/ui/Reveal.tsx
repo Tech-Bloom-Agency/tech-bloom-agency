@@ -8,7 +8,7 @@ interface RevealProps {
 
 export const Reveal = ({ children, width = "100%" }: RevealProps) => {
   return (
-    <div style={{ position: "relative", width, overflow: "hidden" }}>
+    <div className={`relative overflow-hidden ${width === "fit-content" ? "w-fit" : "w-full"}`}>
       <motion.div
         variants={{
           hidden: { opacity: 0, y: 75 },

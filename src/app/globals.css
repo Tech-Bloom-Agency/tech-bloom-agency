@@ -183,3 +183,13 @@ h1, h2, h3 {
     animation: none;
   }
 }
+
+/* Grille décorative du bloc « partenaires » en page d'accueil.
+   Elle était écrite en style inline sur l'élément, ce qui la réinjectait dans
+   le HTML à chaque rendu et empêchait toute politique CSP sans 'unsafe-inline'. */
+.bg-grid-luxury {
+  background-image:
+    linear-gradient(rgba(80, 118, 135, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(80, 118, 135, 0.3) 1px, transparent 1px);
+  background-size: 60px 60px;
+}

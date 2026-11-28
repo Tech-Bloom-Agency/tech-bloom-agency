@@ -1,0 +1,38 @@
+# Tech Bloom Agency
+
+> Agence digitale basée à Antananarivo, Madagascar. Création et refonte de
+> sites web, community management, branding, SEO et accompagnement digital.
+> Site en français. Contact : contact@techbloom.dev, +261 34 10 608 02.
+
+Tech Bloom Agency sert deux publics avec la même équipe :
+
+- Les PME et entrepreneurs malgaches, en direct : site vitrine, boutique en
+  ligne, community management, identité visuelle.
+- Les agences web francophones, en sous-traitance : développement livré sous
+  leur marque (sites vitrine, e-commerce, applications web, refonte,
+  maintenance).
+
+Chiffres publiés sur le site : 13 projets livrés, 7 clients encore actifs.
+Zones servies : Antananarivo et Madagascar, France, Belgique, Suisse et
+Afrique francophone.
+
+## Pages principales
+
+- [Accueil](https://techbloom.dev/) : les deux entrées, services, projets et témoignages.
+- [Services](https://techbloom.dev/services) : community management, social media management, création de site web, refonte, accompagnement digital, création de contenus.
+- [Projets](https://techbloom.dev/portfolio) : réalisations, dont une plateforme de réservation et trois missions de community management.
+- [Partenaires (agences)](https://techbloom.dev/b2b) : offre de sous-traitance en marque blanche, processus et formules.
+- [À propos](https://techbloom.dev/a-propos) : l'agence, l'équipe, les témoignages clients.
+- [Contact](https://techbloom.dev/contact) : formulaire, coordonnées directes, prise de rendez-vous pour un appel découverte.
+
+## Blog
+
+- [Comment choisir la bonne plateforme pour votre site web ?](https://techbloom.dev/blog/1)
+- [L'importance du branding pour les PME malgaches](https://techbloom.dev/blog/2)
+- [SEO local : optimiser votre visibilité à Madagascar](https://techbloom.dev/blog/3)
+- [Les tendances design web 2025](https://techbloom.dev/blog/4)
+
+## Optional
+
+- [Mentions légales](https://techbloom.dev/mentions-legales) : éditeur, hébergeur, confidentialité.
+- [Plan du site](https://techbloom.dev/sitemap.xml)

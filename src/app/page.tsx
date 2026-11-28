@@ -7,10 +7,10 @@ import B2BPreview from "@/components/sections/home/B2BPreview";
 import PageWrapper from "@/components/layout/PageWrapper";
 import { Reveal } from "@/components/ui/Reveal";
 import type { Metadata } from "next";
-import { SITE_CONFIG } from "@/lib/constants";
+import { organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Tech Bloom Agency — Marketing Digital Madagascar | SEO, Social Media, Sites Web",
+  title: "Tech Bloom Agency : sites web et marketing à Madagascar",
   description: "Agence digitale à Antananarivo, Madagascar. Création et refonte de sites web, SEO, community management, publicité et branding orientés conversion.",
   keywords: [
     "marketing digital Madagascar",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "agence digitale Madagascar",
   ],
   openGraph: {
-    title: "Tech Bloom Agency — Marketing Digital Madagascar",
+    title: "Tech Bloom Agency : marketing digital à Madagascar",
     description: "Création de sites web, SEO, community management, publicité et branding, depuis Antananarivo.",
     url: "/",
     siteName: "Tech Bloom Agency",
@@ -31,53 +31,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tech Bloom Agency — Marketing Digital Madagascar",
+    title: "Tech Bloom Agency : marketing digital à Madagascar",
     description: "SEO, social media, publicité et sites web orientés conversion à Madagascar.",
     images: ["/og/og-home.jpg"],
   },
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
-};
-
-// Schema.org JSON-LD — ProfessionalService (sous-type de LocalBusiness) pour
-// le référencement local à Antananarivo. L'ancien bloc publiait l'email Gmail
-// personnel du fondateur, inversait son prénom et pointait vers une page
-// Facebook inexistante ; il n'avait pas non plus de ville.
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": SITE_CONFIG.name,
-  "alternateName": "TBA",
-  "description": SITE_CONFIG.description,
-  "url": SITE_CONFIG.url,
-  "logo": `${SITE_CONFIG.url}/logo/TBA-logo-horizontal.png`,
-  "image": `${SITE_CONFIG.url}/og/og-home.jpg`,
-  "telephone": SITE_CONFIG.phoneE164,
-  "email": SITE_CONFIG.email,
-  "founder": {
-    "@type": "Person",
-    "name": SITE_CONFIG.founder,
-    "jobTitle": "Fondateur et Directeur"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": SITE_CONFIG.city,
-    "addressRegion": SITE_CONFIG.region,
-    "addressCountry": "MG"
-  },
-  "areaServed": [
-    "Antananarivo",
-    "Madagascar",
-    "France",
-    "Belgique",
-    "Suisse",
-    "Afrique francophone"
-  ],
-  "sameAs": [
-    SITE_CONFIG.social.facebook,
-    SITE_CONFIG.social.instagram,
-    SITE_CONFIG.social.linkedin
-  ]
 };
 
 export default function Page() {

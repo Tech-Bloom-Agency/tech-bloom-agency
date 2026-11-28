@@ -11,7 +11,7 @@ export default function CTASection() {
                     </span>
                     <h2 className="text-4xl lg:text-7xl font-serif font-bold text-brand-primary leading-[0.95] tracking-tight max-w-4xl mx-auto">
                         Votre projet mérite <br />
-                        <span className="text-brand-dark-blue opacity-50">une agilité techno—logique.</span>
+                        <span className="text-brand-dark-blue opacity-50">une agilité techno-logique.</span>
                     </h2>
                 </div>
                 

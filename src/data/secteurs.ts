@@ -154,7 +154,7 @@ export const SECTEURS: Secteur[] = [
         ancre: "hotels",
         titre: "Hôtels",
         accroche:
-            "Un voyageur qui vous a déjà trouvés n'a aucune raison de passer par une plateforme — à condition de pouvoir réserver chez vous.",
+            "Un voyageur qui vous a déjà trouvés n'a aucune raison de passer par une plateforme, à condition de pouvoir réserver chez vous.",
         constats: [
             {
                 probleme: "Vos réservations passent par les plateformes",

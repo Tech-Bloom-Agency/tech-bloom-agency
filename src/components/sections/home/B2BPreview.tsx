@@ -30,14 +30,7 @@ export default function B2BPreview() {
   return (
     <section className="relative py-32 px-6 lg:px-12 bg-navy overflow-hidden">
       {/* Background pattern - luxury grid */}
-      <div
-        className="absolute inset-0 opacity-[0.03]"
-        style={{
-          backgroundImage: `linear-gradient(rgba(80, 118, 135, 0.3) 1px, transparent 1px),
-                           linear-gradient(90deg, rgba(80, 118, 135, 0.3) 1px, transparent 1px)`,
-          backgroundSize: "60px 60px",
-        }}
-      />
+      <div className="absolute inset-0 opacity-[0.03] bg-grid-luxury" />
 
       {/* Gradient orbs */}
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue/10 rounded-full blur-3xl" />

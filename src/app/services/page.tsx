@@ -8,7 +8,7 @@ import PageHero from "@/components/ui/PageHero";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Nos Services Digitaux — Création Web, Branding, Marketing | Tech Bloom Agency",
+  title: "Services : sites web, SEO et branding",
   description: "Découvrez nos services : création de sites web, identité visuelle, marketing digital, community management et accompagnement à Madagascar.",
   keywords: [
     "services agence digitale Madagascar",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    title: "Nos Services Digitaux — Tech Bloom Agency",
+    title: "Nos services digitaux : Tech Bloom Agency",
     description: "Création de sites web, branding, marketing digital et accompagnement à Madagascar.",
     url: "/services",
     siteName: "Tech Bloom Agency",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nos Services Digitaux — Tech Bloom Agency",
+    title: "Nos services digitaux : Tech Bloom Agency",
     description: "Création web, branding, marketing digital à Madagascar.",
     images: ["/og/og-services.jpg"],
   },

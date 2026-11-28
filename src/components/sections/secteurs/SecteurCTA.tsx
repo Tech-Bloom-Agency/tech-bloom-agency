@@ -55,7 +55,7 @@ export default function SecteurCTA() {
                     >
                         {SITE_CONFIG.email}
                     </a>{" "}
-                    — basés à {SITE_CONFIG.city}, nous nous déplaçons sur place.
+                    Basés à {SITE_CONFIG.city}, nous nous déplaçons sur place.
                 </p>
             </div>
         </section>

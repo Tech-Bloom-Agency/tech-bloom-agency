@@ -29,14 +29,11 @@ const bitter = Bitter({
 
 export const metadata: Metadata = {
     title: {
-        default: "Tech Bloom Agency — Agence digitale à Antananarivo, Madagascar",
+        default: "Tech Bloom Agency : agence digitale à Madagascar",
         template: `%s | ${SITE_CONFIG.name}`,
     },
     description: SITE_CONFIG.description,
     metadataBase: SITE_CONFIG.url ? new URL(SITE_CONFIG.url) : null,
-    alternates: {
-        canonical: '/',
-    },
     verification: {
         google: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
     },

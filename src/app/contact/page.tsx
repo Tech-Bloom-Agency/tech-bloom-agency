@@ -4,22 +4,31 @@ import PageHero from "@/components/ui/PageHero";
 import { Mail, Phone, MapPin, Clock, Facebook, Instagram, Linkedin } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 import type { Metadata } from "next";
+import { organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Contact — Tech Bloom Agency | Madagascar",
+  title: "Contact : agence digitale à Antananarivo",
   description: "Contactez Tech Bloom Agency pour votre projet digital. Formulaire de contact, prise de rendez-vous en ligne et coordonnées directes.",
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    title: "Contact — Tech Bloom Agency",
+    title: "Contact : Tech Bloom Agency",
     description: "Contactez-nous pour votre projet digital : sites web, branding, marketing et accompagnement à Madagascar.",
     url: "/contact",
   },
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
   return (
     <PageWrapper>
+      {/* Fiche d'établissement : c'est la page que les moteurs lisent pour
+          rattacher l'adresse et le téléphone à l'entreprise. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+
       {/* Luxury Hero */}
       <PageHero
         title="Parlons de votre projet."

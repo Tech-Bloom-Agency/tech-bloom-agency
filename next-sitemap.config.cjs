@@ -27,6 +27,16 @@ module.exports = {
     // digitale généraliste ; un segment de prospection ne doit pas devenir
     // son positionnement aux yeux de Google.
     "/restaurants-hotels",
+    // next-sitemap ramasse tout ce qu'il trouve dans la sortie du build : les
+    // icônes et les fichiers robots/sitemap s'y retrouvaient comme des pages
+    // à indexer. Ce ne sont pas des URL de contenu.
+    "/icon.svg",
+    "/apple-icon.png",
+    "/favicon.ico",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/sitemap-*.xml",
+    "/llms.txt",
   ],
   
   // Transformation des URLs
